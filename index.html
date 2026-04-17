@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>Navigation Example</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+<!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;500&display=swap" rel="stylesheet">
+
+    <!-- Fav Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="manifest" href="images/site.webmanifest">
+</head>
+
+<body>
+<div id="headerWrapper">
+	<header>
+        <img src="images/logo.png" alt="logo">
+		<span>Univeristy of School</span>
+        <a href="#navlinks">&#9776;</a>
+	</header>
+</div><!-- end header wrapper -->
+
+    
+    
+<div id="navWrapper">
+    <nav id="navlinks">
+        <a href="#top">&#10005</a>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Grades</a></li>
+            <li class="active"><a href="#">Admissions</a></li>
+            <li><a href="#">Professors</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</div> <!-- end nav wrapper -->
+
+<div id="mainWrapper">
+    <main>
+        <h1>The University Admissions Office</h1>
+
+        <p>Welcome to the University of School! We are so glad you are interested in applying to our school. Please fill out the form below and we will be in touch with you soon.</p>
+        
+        <form method="GET" action="thanks.html" class="my-form" autocomplete="on">
+            <h3>Personal Information</h3>
+            <label>First Name: <input type="text" name="fname" autocomplete="given-name" required title="First Name Here"></label>
+            <label>Last Name: <input type="text" name="lname" autocomplete="family-name" required title="Last Name Here"></label>
+            <label>Email: <input type="email" name="email" autocomplete="email" required title="Your Email Please"></label>
+            <label>Phone: <input type="tel" name="phone" autocomplete="tel" required title="Cell Phone Here"></label>
+
+            <h3>What is your communication preference?</h3>
+            <label><input type="radio" name="contact_pref" value="tel"> Telephone</label>
+            <label><input type="radio" name="contact_pref" value="email"> Email</label>
+            <label><input type="radio" name="contact_pref" value="mail"> Mail</label>
+            <label><input type="radio" name="contact_pref" value="other"> Other</label>
+
+
+              <label>
+                <h3>What previous universities have you attended?</h3>
+                <select name="school">
+                    <option value="No Selection Made">Please Select</option>
+                    <option value="byu">BYU</option>
+                    <option value="byui">BYU-Idaho</option>
+                    <option value="utah state">Utah State University</option>
+                    <option value="UW">University of Wisconsin</option>
+                    <option value="UofU">University of Utah</option>
+                    <option value="other">Other</option>
+                </select>
+                </label>
+
+
+            <h3>Your High School graduation year</h3>
+            <label>
+                <select name="condition">
+                    <option value="No Selection Made">Please Select</option>
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                    <option value="2026">2026</option>
+                    <option value="2027">2027</option>
+                    <option value="2028">2028</option>
+                </select>
+            </label>
+
+            <h3>What education have you completed?</h3>
+            <label><input type="checkbox" name="highschool"> High School</label>
+            <label><input type="checkbox" name="associate"> Associate Degree</label>
+            <label><input type="checkbox" name="bachelor"> Bachelor's Degree</label>
+            <label><input type="checkbox" name="grad"> Graduate</label>
+            <label><input type="checkbox" name="other"> Other</label>
+
+            <h3>Account Information</h3>
+            <label>Username (5-10 upper or lowercase letters)<input type="text" required minlength="5" maxlength="10" required pattern="[A-Za-z]{5,10}" title="Please enter a UserName with at least 5 characters"></label>
+
+            <label>Password (5-10 upercase or lowercase letters)<input type="password" name="password" required minlength="6" title="Please enter a Password with at least 5 captial or lowercase letters"></label>
+
+            <input type="submit" value="submit contact form">
+        </form>
+     
+
+    </main>
+</div><!-- end main wrapper -->
+    
+<div id="footerWrapper">
+    <footer>
+        <p>Copyright &copy; Brittany Thompson &bull; 2025 Design Thinking Inc. All rights reserved. 
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> | <a href="#">Clients</a></p>
+    </footer>
+</div> <!-- end footer wrapper -->
+   
+</body>
+</html> 
